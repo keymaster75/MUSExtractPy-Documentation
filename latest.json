@@ -8,5 +8,6 @@
   "release_notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "mandatory": false,
-  "release_notes": "Početno izdanje javne dokumentacije. Provera ažuriranja biće aktivirana u narednoj verziji aplikacije."
+  "release_notes": "Početno izdanje javne dokumentacije. Provera ažuriranja biće aktivirana u narednoj verziji aplikacije.",
+  "product": "MUSExtractPy"
 }
