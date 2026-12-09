@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0a34",
+  "version": "0.2.0a35",
   "release_date": "2026-12-09",
   "minimum_version": "0.2.0a32",
   "download_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/downloads.html",
@@ -8,6 +8,6 @@
   "release_notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "mandatory": false,
-  "release_notes": "A34 donosi javnu dokumentaciju, proveru ažuriranja, lokalne licence i prenosivi License Manager. Instalacioni paket još nije objavljen na stranici za preuzimanje.",
+  "release_notes": "A35 prikazuje MUSExtractPy ikonicu u prozoru O programu. Testna verzija se trenutno dostavlja učesnicima provere.",
   "product": "MUSExtractPy"
 }
