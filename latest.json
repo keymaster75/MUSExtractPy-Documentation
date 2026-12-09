@@ -1,14 +1,14 @@
 {
-  "version": "0.2.0a35",
+  "version": "0.2.0a36",
   "release_date": "2026-12-09",
   "minimum_version": "0.2.0a32",
   "download_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/downloads.html",
-  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a35/MUSExtractPy-0.2.0a35-Setup.exe",
-  "installer_filename": "MUSExtractPy-0.2.0a35-Setup.exe",
-  "installer_sha256": "4ffd52121a8c2fa57c8db29a943b1f26e043c559addd2d5708ffa90d491450f7",
+  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a36/MUSExtractPy-0.2.0a36-Setup.exe",
+  "installer_filename": "MUSExtractPy-0.2.0a36-Setup.exe",
+  "installer_sha256": "1a2b5106e854497a99da80f69ea062c92de6fd46eff0ecd0321811d024b23322",
   "release_notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "mandatory": false,
-  "release_notes": "A35 prikazuje MUSExtractPy ikonicu u prozoru O programu. Testna verzija je namenjena kontrolisanom testiranju.",
+  "release_notes": "A36 uvodi direktno preuzimanje instalacionog paketa uz proveru SHA-256 kontrolnog zbira i potvrdu korisnika pre pokretanja instalacije.",
   "product": "MUSExtractPy"
 }
