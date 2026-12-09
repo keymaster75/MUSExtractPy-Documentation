@@ -3,11 +3,12 @@
   "release_date": "2026-12-09",
   "minimum_version": "0.2.0a32",
   "download_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/downloads.html",
-  "installer_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/downloads.html",
-  "installer_filename": "",
+  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a35/MUSExtractPy-0.2.0a35-Setup.exe",
+  "installer_filename": "MUSExtractPy-0.2.0a35-Setup.exe",
+  "installer_sha256": "4ffd52121a8c2fa57c8db29a943b1f26e043c559addd2d5708ffa90d491450f7",
   "release_notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "mandatory": false,
-  "release_notes": "A35 prikazuje MUSExtractPy ikonicu u prozoru O programu. Testna verzija se trenutno dostavlja učesnicima provere.",
+  "release_notes": "A35 prikazuje MUSExtractPy ikonicu u prozoru O programu. Testna verzija je namenjena kontrolisanom testiranju.",
   "product": "MUSExtractPy"
 }
