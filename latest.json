@@ -1,14 +1,14 @@
 {
-  "version": "0.2.0a39",
+  "version": "0.2.0a40",
   "release_date": "2026-12-14",
   "minimum_version": "0.2.0a32",
   "download_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/downloads.html",
-  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a39/MUSExtractPy-0.2.0a39-Setup.exe",
-  "installer_filename": "MUSExtractPy-0.2.0a39-Setup.exe",
-  "installer_sha256": "f769579a4b276cd8b553b70ccf14c7c3ab1a391ab45aff068c316a6413c11532",
+  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a40/MUSExtractPy-0.2.0a40-Setup.exe",
+  "installer_filename": "MUSExtractPy-0.2.0a40-Setup.exe",
+  "installer_sha256": "1f7579681e422d9d0a21fcb410f7a021fef22bd50f001605507e6645c3623701",
   "release_notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "mandatory": false,
-  "release_notes": "A39 uvodi opcioni čarobnjak za pripremu BB-a, pregled prvih pet redova i grupnu potvrdu predloženih zbirova. Kontrole prikazuju iznose sa dve decimale.",
+  "release_notes": "A40 unapređuje čarobnjak za MUS uzorkovanje uz zadržan Napredni prikaz. Batch tok dobija pregled uvoza, a rezultati prikazuju status, parametre i broj stavki po sheetu.",
   "product": "MUSExtractPy"
 }
