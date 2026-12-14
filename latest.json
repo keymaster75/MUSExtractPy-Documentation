@@ -1,14 +1,14 @@
 {
-  "version": "0.2.0a36",
-  "release_date": "2026-12-09",
+  "version": "0.2.0a37",
+  "release_date": "2026-12-14",
   "minimum_version": "0.2.0a32",
   "download_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/downloads.html",
-  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a36/MUSExtractPy-0.2.0a36-Setup.exe",
-  "installer_filename": "MUSExtractPy-0.2.0a36-Setup.exe",
-  "installer_sha256": "1a2b5106e854497a99da80f69ea062c92de6fd46eff0ecd0321811d024b23322",
+  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a37/MUSExtractPy-0.2.0a37-Setup.exe",
+  "installer_filename": "MUSExtractPy-0.2.0a37-Setup.exe",
+  "installer_sha256": "4a5719a707deea7bab80ac12055d487c9bb76d8f821dca1d5b5074b4855ddead",
   "release_notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "mandatory": false,
-  "release_notes": "A36 uvodi direktno preuzimanje instalacionog paketa uz proveru SHA-256 kontrolnog zbira i potvrdu korisnika pre pokretanja instalacije.",
+  "release_notes": "A37 unapređuje pripremu konfirmacija, pojašnjava izbor konta u BB-u i interval uzorka, i dodaje izbor preuzimanja, odlaganja ili preskakanja u obaveštenju o ažuriranju.",
   "product": "MUSExtractPy"
 }
