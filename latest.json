@@ -1,14 +1,14 @@
 {
-  "version": "0.2.0a37",
+  "version": "0.2.0a38",
   "release_date": "2026-12-14",
   "minimum_version": "0.2.0a32",
   "download_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/downloads.html",
-  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a37/MUSExtractPy-0.2.0a37-Setup.exe",
-  "installer_filename": "MUSExtractPy-0.2.0a37-Setup.exe",
-  "installer_sha256": "4a5719a707deea7bab80ac12055d487c9bb76d8f821dca1d5b5074b4855ddead",
+  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a38/MUSExtractPy-0.2.0a38-Setup.exe",
+  "installer_filename": "MUSExtractPy-0.2.0a38-Setup.exe",
+  "installer_sha256": "fccd1b82aba95f307aa120ceb66e92a661dc586c8fd6a2e8b9a68a4f51bd83ee",
   "release_notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "mandatory": false,
-  "release_notes": "A37 unapređuje pripremu konfirmacija, pojašnjava izbor konta u BB-u i interval uzorka, i dodaje izbor preuzimanja, odlaganja ili preskakanja u obaveštenju o ažuriranju.",
+  "release_notes": "A38 dodaje opcioni čarobnjak za konfirmacije i domaće DOCX obrasce. Napredni prikaz se otvara prvi. Pri promeni prikaza zadržavate unete podatke.",
   "product": "MUSExtractPy"
 }
