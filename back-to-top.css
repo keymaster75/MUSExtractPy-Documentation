@@ -1,0 +1,23 @@
+.back-to-top {
+  position: fixed;
+  right: calc(16px + env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 5;
+  min-height: 44px;
+  padding: 8px 15px;
+  border: 1px solid #fff;
+  border-radius: 24px;
+  background: #202858;
+  color: #fff;
+  font: 600 14px/1.4 "Segoe UI", Arial, sans-serif;
+  cursor: pointer;
+}
+
+.back-to-top:hover {
+  background: #245d79;
+}
+
+.back-to-top:focus-visible {
+  outline: 3px solid #245d79;
+  outline-offset: 2px;
+}
