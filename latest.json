@@ -1,14 +1,14 @@
 {
-  "version": "0.2.0a41",
+  "version": "0.2.0a42",
   "release_date": "2026-12-15",
   "minimum_version": "0.2.0a32",
   "download_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/downloads.html",
-  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a41/MUSExtractPy-0.2.0a41-Setup.exe",
-  "installer_filename": "MUSExtractPy-0.2.0a41-Setup.exe",
-  "installer_sha256": "b4bdebdb3abdbd8d6c7cd9aad2ea215fb8c0cfe854e0c18a22c8deb5583a45f1",
+  "installer_url": "https://github.com/keymaster75/MUSExtractPy-Documentation/releases/download/v0.2.0a42/MUSExtractPy-0.2.0a42-Setup.exe",
+  "installer_filename": "MUSExtractPy-0.2.0a42-Setup.exe",
+  "installer_sha256": "9313e01c75ca226f621503137d991ac4712f9d59e65ee8a815ba4b25f126f884",
   "release_notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "notes_url": "https://keymaster75.github.io/MUSExtractPy-Documentation/release-notes.html",
   "mandatory": false,
-  "release_notes": "A41 uvodi početni ekran sa izborom Čarobnjaka ili Naprednog prikaza i povratkom uz očuvanje unosa. Sažetak poslednje obrade prikazuje status, uspešne sheetove, MUS uzorak i high-value stavke.",
+  "release_notes": "A42 dodaje kartice za direktan pristup modulima, ažuriranjima, licenci i pomoći. Početni ekran prikazuje rezime poslednje obrade i nudi odvojena dugmad za pregled rezultata i otvaranje izlaznog foldera. Raspored se prilagođava širini prozora.",
   "product": "MUSExtractPy"
 }
